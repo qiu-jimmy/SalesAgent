@@ -1,5 +1,5 @@
 <view class="page lead-page">
-  <view class="page-header">
+  <view class="page-header" style="{{navStyle}}">
     <view class="page-title">留资信息</view>
     <view class="page-subtitle">为您安排专业顾问一对一服务。正式方案和报价需顾问审核后反馈。</view>
   </view>

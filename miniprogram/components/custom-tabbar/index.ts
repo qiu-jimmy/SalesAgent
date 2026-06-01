@@ -6,12 +6,21 @@ Component({
     }
   },
   data: {
+    safeBottom: 0,
     tabs: [
       { key: 'home', label: '首页', path: '/pages/home/index' },
       { key: 'chat', label: '咨询', path: '/pages/chat/index' },
       { key: 'plan', label: '方案', path: '/pages/plan/index' },
       { key: 'profile', label: '我的', path: '/pages/profile/index' }
     ]
+  },
+  lifetimes: {
+    attached() {
+      const app = getApp<IAppOption>();
+      const info = wx.getSystemInfoSync();
+      const safeBottom = app.globalData.safeAreaBottom || (info.safeArea ? Math.max(info.screenHeight - info.safeArea.bottom, 0) : 0);
+      this.setData({ safeBottom });
+    }
   },
   methods: {
     handleTap(event: any) {

@@ -1,5 +1,5 @@
 <view class="page plan-page">
-  <view class="page-header">
+  <view class="page-header" style="{{navStyle}}">
     <view class="page-title">我的方案</view>
     <view class="page-subtitle">方案默认进入人工审批流程，小程序端仅展示受控摘要。</view>
   </view>

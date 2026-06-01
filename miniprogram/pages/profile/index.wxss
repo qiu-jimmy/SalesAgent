@@ -1,5 +1,6 @@
 .profile-page {
-  padding-bottom: 220rpx;
+  padding-bottom: calc(252rpx + env(safe-area-inset-bottom));
+  padding-bottom: calc(252rpx + constant(safe-area-inset-bottom));
 }
 
 .user-card {
@@ -13,7 +14,7 @@
   width: 118rpx;
   height: 118rpx;
   border-radius: 36rpx;
-  background: linear-gradient(135deg, #1457d9, #4da3ff);
+  background: linear-gradient(135deg, #2D6CDF, #4DA3FF);
   color: #ffffff;
   display: flex;
   align-items: center;
@@ -21,12 +22,14 @@
   margin-right: 24rpx;
   font-size: 48rpx;
   font-weight: 900;
-  box-shadow: 0 16rpx 30rpx rgba(20, 87, 217, 0.2);
+  box-shadow: 0 16rpx 30rpx rgba(45, 108, 223, 0.2);
+  flex-shrink: 0;
 }
 
 .user-name {
   color: #0f2f69;
   font-size: 34rpx;
+  line-height: 1.35;
   font-weight: 900;
 }
 
@@ -34,6 +37,7 @@
   margin-top: 10rpx;
   color: #6b7280;
   font-size: 24rpx;
+  line-height: 1.45;
 }
 
 .menu-card {
@@ -63,15 +67,17 @@
   font-size: 24rpx;
   font-weight: 900;
   margin-right: 18rpx;
+  flex-shrink: 0;
 }
 
-.icon-blue { background: #1457d9; }
-.icon-green { background: #17c9a3; }
-.icon-orange { background: #ffb020; }
-.icon-cyan { background: #4da3ff; }
+.icon-blue { background: #2D6CDF; }
+.icon-green { background: #17C9A3; }
+.icon-orange { background: #FFB020; }
+.icon-cyan { background: #4DA3FF; }
 
 .menu-title {
   flex: 1;
+  min-width: 0;
   color: #1f2a44;
   font-size: 27rpx;
   font-weight: 700;
@@ -80,6 +86,8 @@
 .menu-arrow {
   color: #9aa5b8;
   font-size: 42rpx;
+  line-height: 1;
+  flex-shrink: 0;
 }
 
 .version {

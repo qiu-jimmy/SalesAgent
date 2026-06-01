@@ -3,14 +3,21 @@ import { consultationRecords, PlanDetail } from '../../utils/mock';
 
 Page({
   data: {
+    navStyle: '',
     activeTab: 'summary',
     plan: null as PlanDetail | null,
     records: consultationRecords
   },
   onLoad() {
+    this.updateLayout();
     getPlanDetail().then(plan => {
       this.setData({ plan });
     });
+  },
+  updateLayout() {
+    const app = getApp<IAppOption>();
+    const navBarHeight = app.globalData.navBarHeight || 88;
+    this.setData({ navStyle: `padding-top: ${navBarHeight + 12}px;` });
   },
   switchTab(event: any) {
     this.setData({ activeTab: event.currentTarget.dataset.tab });

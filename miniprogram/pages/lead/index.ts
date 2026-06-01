@@ -3,6 +3,7 @@ import { isMainlandPhone, isNonEmpty, normalizeInput } from '../../utils/validat
 
 Page({
   data: {
+    navStyle: '',
     selectedProduct: '',
     agreed: false,
     gradeOptions: ['小学高年级', '初中生', '高中生', '其他'],
@@ -16,7 +17,9 @@ Page({
     }
   },
   onLoad(query: any) {
-    this.setData({ selectedProduct: query.product || '' });
+    const app = getApp<IAppOption>();
+    const navBarHeight = app.globalData.navBarHeight || 88;
+    this.setData({ selectedProduct: query.product || '', navStyle: `padding-top: ${navBarHeight + 12}px;` });
   },
   handleInput(event: any) {
     const field = event.currentTarget.dataset.field;

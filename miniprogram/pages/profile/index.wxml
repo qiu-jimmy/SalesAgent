@@ -1,5 +1,5 @@
 <view class="page profile-page">
-  <view class="page-header">
+  <view class="page-header" style="{{navStyle}}">
     <view class="page-title">我的</view>
     <view class="page-subtitle">查看咨询、方案和顾问服务入口。</view>
   </view>

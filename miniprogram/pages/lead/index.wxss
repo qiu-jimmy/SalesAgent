@@ -1,5 +1,6 @@
 .lead-page {
-  padding-bottom: 220rpx;
+  padding-bottom: calc(252rpx + env(safe-area-inset-bottom));
+  padding-bottom: calc(252rpx + constant(safe-area-inset-bottom));
 }
 
 .form-card {
@@ -25,31 +26,38 @@
 .picker-value {
   height: 86rpx;
   border-radius: 22rpx;
-  background: #f7faff;
-  border: 1rpx solid rgba(20, 87, 217, 0.1);
+  background: #F7FAFF;
+  border: 1rpx solid rgba(45, 108, 223, 0.1);
   padding: 0 22rpx;
   color: #1f2a44;
   font-size: 26rpx;
   display: flex;
   align-items: center;
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .two-col {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 18rpx;
+}
+
+.two-col > view {
+  min-width: 0;
 }
 
 .agreement {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   margin: 14rpx 0 28rpx;
   color: #6b7280;
   font-size: 24rpx;
+  line-height: 1.5;
 }
 
 .agreement text {
-  color: #1457d9;
+  color: #2D6CDF;
   font-weight: 700;
 }
 
@@ -59,17 +67,19 @@
   border-radius: 10rpx;
   border: 3rpx solid #c9d5ea;
   margin-right: 12rpx;
+  margin-top: 1rpx;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #ffffff;
   font-size: 22rpx;
   font-weight: 900;
+  flex-shrink: 0;
 }
 
 .checkbox.checked {
-  background: #1457d9;
-  border-color: #1457d9;
+  background: #2D6CDF;
+  border-color: #2D6CDF;
 }
 
 .submit-btn {
@@ -79,7 +89,7 @@
 .urgent {
   margin-top: 22rpx;
   text-align: center;
-  color: #1457d9;
+  color: #2D6CDF;
   font-size: 25rpx;
   font-weight: 700;
 }

@@ -18,24 +18,29 @@
   flex-shrink: 0;
 }
 
+.status-content {
+  min-width: 0;
+}
+
 .status-success .status-icon {
-  background: rgba(23, 201, 100, 0.12);
-  color: #17c964;
+  background: rgba(23, 201, 163, 0.12);
+  color: #17C9A3;
 }
 
 .status-warning .status-icon {
   background: rgba(255, 176, 32, 0.14);
-  color: #ffb020;
+  color: #FFB020;
 }
 
 .status-lock .status-icon {
-  background: rgba(20, 87, 217, 0.1);
-  color: #1457d9;
+  background: rgba(45, 108, 223, 0.1);
+  color: #2D6CDF;
 }
 
 .status-title {
   color: #0f2f69;
   font-size: 28rpx;
+  line-height: 1.35;
   font-weight: 800;
 }
 

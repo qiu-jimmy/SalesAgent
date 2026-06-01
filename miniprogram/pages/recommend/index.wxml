@@ -1,5 +1,5 @@
 <view class="page recommend-page">
-  <view class="page-header">
+  <view class="page-header" style="{{navStyle}}">
     <view class="page-title">推荐方向</view>
     <view class="page-subtitle">根据您的需求，我们为您推荐以下研学方向。推荐结果仅展示方向摘要，不展示完整资源明细。</view>
   </view>
@@ -27,7 +27,7 @@
     bind:select="handleSelect"
   ></recommend-card>
 
-  <view class="bottom-actions">
+  <view class="bottom-actions" style="{{bottomActionStyle}}">
     <button class="secondary-btn" bindtap="showMore">查看更多方向</button>
     <button class="primary-btn" bindtap="goLead">提交留资获取顾问建议</button>
   </view>
