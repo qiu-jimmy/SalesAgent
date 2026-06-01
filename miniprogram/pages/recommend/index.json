@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "custom-tabbar": "/components/custom-tabbar/index",
+    "recommend-card": "/components/recommend-card/index"
+  }
+}

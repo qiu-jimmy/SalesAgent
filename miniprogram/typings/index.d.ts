@@ -1,0 +1,15 @@
+declare const wx: any;
+declare function Page(options: any): void;
+declare function App<T = any>(options: T): void;
+declare function Component(options: any): void;
+declare function getCurrentPages(): any[];
+declare function setTimeout(handler: (...args: any[]) => void, timeout?: number): number;
+declare const console: { log: (...args: any[]) => void; warn: (...args: any[]) => void; error: (...args: any[]) => void };
+
+interface IAppOption {
+  globalData: {
+    safeAreaTop: number;
+    statusBarHeight: number;
+  };
+  onLaunch?: () => void;
+}

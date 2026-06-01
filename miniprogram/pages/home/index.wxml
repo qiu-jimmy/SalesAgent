@@ -1,0 +1,50 @@
+<view class="page home-page">
+  <view class="home-hero">
+    <view class="brand-row">
+      <image class="brand-lockup" src="/assets/images/brand/logo.png" mode="aspectFit"></image>
+      <view class="brand-subtitle">让研学更科学，让成长更清晰</view>
+    </view>
+
+    <view class="hero-content">
+      <view class="hero-text">
+        <view class="hero-kicker">AI STUDY TOUR</view>
+        <view class="hero-title">智能匹配研学方向</view>
+        <view class="hero-desc">结合年级、兴趣、预算与天数，为家庭提供更清晰的咨询入口。</view>
+      </view>
+      <view class="robot-wrap">
+        <view class="robot-halo"></view>
+        <image class="robot-image" src="/assets/images/illustrations/robot-hero.png" mode="aspectFit"></image>
+      </view>
+    </view>
+  </view>
+
+  <view class="consult-card card">
+    <view class="consult-icon">AI</view>
+    <view class="consult-body">
+      <view class="consult-title">您好！我是研学智能顾问小研</view>
+      <view class="consult-desc">我可以帮您看年级、兴趣、预算，为您推荐合适的研学方向。</view>
+    </view>
+    <button class="primary-btn consult-btn" hover-class="btn-hover" bindtap="startChat">开始咨询</button>
+  </view>
+
+  <view class="quick-section">
+    <view class="section-title">快捷咨询</view>
+    <view class="quick-grid">
+      <view wx:for="{{quickTags}}" wx:key="title" class="quick-card card" data-question="{{item.question}}" bindtap="handleQuickAsk">
+        <view class="quick-icon {{item.className}}">{{item.icon}}</view>
+        <view class="quick-title">{{item.title}}</view>
+        <view class="quick-desc">{{item.desc}}</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="notice-card card">
+    <view class="notice-head">
+      <view class="status-dot"></view>
+      <text>小程序端受控展示</text>
+    </view>
+    <view class="notice-text">产品方向、需求收集和留资入口可直接查看；完整行程、供应商资源和报价明细需顾问审核后反馈。</view>
+  </view>
+
+  <custom-tabbar active="home"></custom-tabbar>
+</view>

@@ -1,0 +1,90 @@
+.profile-page {
+  padding-bottom: 220rpx;
+}
+
+.user-card {
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 26rpx;
+}
+
+.user-avatar-large {
+  width: 118rpx;
+  height: 118rpx;
+  border-radius: 36rpx;
+  background: linear-gradient(135deg, #1457d9, #4da3ff);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 24rpx;
+  font-size: 48rpx;
+  font-weight: 900;
+  box-shadow: 0 16rpx 30rpx rgba(20, 87, 217, 0.2);
+}
+
+.user-name {
+  color: #0f2f69;
+  font-size: 34rpx;
+  font-weight: 900;
+}
+
+.user-desc {
+  margin-top: 10rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.menu-card {
+  overflow: hidden;
+}
+
+.menu-item {
+  min-height: 104rpx;
+  display: flex;
+  align-items: center;
+  padding: 0 28rpx;
+  border-bottom: 1rpx solid rgba(214, 226, 255, 0.68);
+}
+
+.menu-item:last-child {
+  border-bottom: 0;
+}
+
+.menu-icon {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 18rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 24rpx;
+  font-weight: 900;
+  margin-right: 18rpx;
+}
+
+.icon-blue { background: #1457d9; }
+.icon-green { background: #17c9a3; }
+.icon-orange { background: #ffb020; }
+.icon-cyan { background: #4da3ff; }
+
+.menu-title {
+  flex: 1;
+  color: #1f2a44;
+  font-size: 27rpx;
+  font-weight: 700;
+}
+
+.menu-arrow {
+  color: #9aa5b8;
+  font-size: 42rpx;
+}
+
+.version {
+  margin-top: 40rpx;
+  text-align: center;
+  color: #9aa5b8;
+  font-size: 23rpx;
+}

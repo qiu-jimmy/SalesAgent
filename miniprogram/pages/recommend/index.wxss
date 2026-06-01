@@ -1,0 +1,52 @@
+.recommend-page {
+  padding-bottom: 310rpx;
+}
+
+.filter-card {
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+}
+
+.filter-title {
+  color: #0f2f69;
+  font-size: 28rpx;
+  font-weight: 800;
+  margin-bottom: 18rpx;
+}
+
+.filter-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+}
+
+.loading-card {
+  height: 140rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b7280;
+  font-size: 25rpx;
+  margin-bottom: 24rpx;
+}
+
+.loading-circle {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 50%;
+  border: 5rpx solid rgba(20, 87, 217, 0.12);
+  border-top-color: #1457d9;
+  margin-right: 16rpx;
+}
+
+.bottom-actions {
+  position: fixed;
+  left: 28rpx;
+  right: 28rpx;
+  bottom: calc(env(safe-area-inset-bottom) + 154rpx);
+  bottom: calc(constant(safe-area-inset-bottom) + 154rpx);
+  z-index: 60;
+  display: grid;
+  grid-template-columns: 0.86fr 1.3fr;
+  gap: 18rpx;
+}

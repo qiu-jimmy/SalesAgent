@@ -1,0 +1,12 @@
+<view class="status-card card status-{{type}}">
+  <view class="status-icon">
+    <text wx:if="{{type === 'success'}}">✓</text>
+    <text wx:elif="{{type === 'warning'}}">!</text>
+    <text wx:elif="{{type === 'lock'}}">□</text>
+    <text wx:else>i</text>
+  </view>
+  <view class="status-content">
+    <view class="status-title">{{title}}</view>
+    <view class="status-desc">{{desc}}</view>
+  </view>
+</view>

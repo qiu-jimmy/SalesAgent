@@ -1,0 +1,85 @@
+.lead-page {
+  padding-bottom: 220rpx;
+}
+
+.form-card {
+  padding: 30rpx;
+}
+
+.form-item {
+  margin-bottom: 26rpx;
+}
+
+.label {
+  color: #0f2f69;
+  font-size: 25rpx;
+  font-weight: 800;
+  margin-bottom: 14rpx;
+}
+
+.label text {
+  color: #f04438;
+}
+
+.form-item input,
+.picker-value {
+  height: 86rpx;
+  border-radius: 22rpx;
+  background: #f7faff;
+  border: 1rpx solid rgba(20, 87, 217, 0.1);
+  padding: 0 22rpx;
+  color: #1f2a44;
+  font-size: 26rpx;
+  display: flex;
+  align-items: center;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18rpx;
+}
+
+.agreement {
+  display: flex;
+  align-items: center;
+  margin: 14rpx 0 28rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+}
+
+.agreement text {
+  color: #1457d9;
+  font-weight: 700;
+}
+
+.checkbox {
+  width: 36rpx;
+  height: 36rpx;
+  border-radius: 10rpx;
+  border: 3rpx solid #c9d5ea;
+  margin-right: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 22rpx;
+  font-weight: 900;
+}
+
+.checkbox.checked {
+  background: #1457d9;
+  border-color: #1457d9;
+}
+
+.submit-btn {
+  margin-top: 12rpx;
+}
+
+.urgent {
+  margin-top: 22rpx;
+  text-align: center;
+  color: #1457d9;
+  font-size: 25rpx;
+  font-weight: 700;
+}

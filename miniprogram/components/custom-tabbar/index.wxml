@@ -1,0 +1,27 @@
+<view class="tabbar-shell">
+  <view class="tabbar card">
+    <view
+      wx:for="{{tabs}}"
+      wx:key="key"
+      class="tabbar-item {{active === item.key ? 'is-active' : ''}}"
+      data-index="{{index}}"
+      bindtap="handleTap"
+    >
+      <view class="tab-icon icon-{{item.key}}">
+        <block wx:if="{{item.key === 'home'}}">
+          <view class="home-roof"></view><view class="home-body"></view>
+        </block>
+        <block wx:elif="{{item.key === 'chat'}}">
+          <view class="chat-bubble"><view class="chat-dot dot-1"></view><view class="chat-dot dot-2"></view><view class="chat-dot dot-3"></view></view>
+        </block>
+        <block wx:elif="{{item.key === 'plan'}}">
+          <view class="plan-paper"><view></view><view></view></view>
+        </block>
+        <block wx:else>
+          <view class="profile-head"></view><view class="profile-body"></view>
+        </block>
+      </view>
+      <text class="tab-label">{{item.label}}</text>
+    </view>
+  </view>
+</view>

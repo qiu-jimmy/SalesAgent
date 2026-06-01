@@ -1,0 +1,54 @@
+<view class="page chat-page">
+  <view class="page-header chat-header">
+    <view class="page-title-row">
+      <view>
+        <view class="page-title">AI 咨询</view>
+        <view class="page-subtitle">小研会逐步了解年级、天数、预算和兴趣方向。</view>
+      </view>
+      <view class="online-pill"><view></view>在线</view>
+    </view>
+  </view>
+
+  <scroll-view class="message-list" scroll-y="true" scroll-into-view="{{scrollIntoView}}" enable-flex="true">
+    <view
+      wx:for="{{messages}}"
+      wx:key="id"
+      id="msg-{{item.id}}"
+      class="message-row {{item.role === 'user' ? 'message-user' : 'message-ai'}}"
+    >
+      <view wx:if="{{item.role === 'ai'}}" class="avatar ai-avatar"><image src="/assets/images/illustrations/robot-hero.png" mode="aspectFit"></image></view>
+      <view class="bubble {{item.role === 'user' ? 'user-bubble' : 'ai-bubble'}}">
+        <text>{{item.content}}</text>
+      </view>
+      <view wx:if="{{item.role === 'user'}}" class="avatar user-avatar">我</view>
+    </view>
+
+    <view wx:if="{{isTyping}}" class="message-row message-ai" id="typing">
+      <view class="avatar ai-avatar"><image src="/assets/images/illustrations/robot-hero.png" mode="aspectFit"></image></view>
+      <view class="bubble ai-bubble typing-bubble">
+        <view class="typing-dot"></view><view class="typing-dot"></view><view class="typing-dot"></view>
+      </view>
+    </view>
+
+    <view wx:if="{{completed}}" class="collected-card card" id="collected">
+      <view class="collected-icon">✓</view>
+      <view class="collected-title">已初步了解您的需求</view>
+      <view class="collected-desc">系统将基于已收集的信息推荐研学方向。完整方案和正式报价仍需顾问审核后开放。</view>
+      <button class="primary-btn" bindtap="goRecommend">查看推荐方向</button>
+    </view>
+  </scroll-view>
+
+  <view class="chat-bottom">
+    <scroll-view class="quick-options" scroll-x="true" wx:if="{{quickOptions.length > 0}}">
+      <view class="option-row">
+        <view wx:for="{{quickOptions}}" wx:key="*this" class="option-chip" data-text="{{item}}" bindtap="handleQuickReply">{{item}}</view>
+      </view>
+    </scroll-view>
+    <view class="input-card card">
+      <input class="chat-input" value="{{inputValue}}" placeholder="请输入您的问题..." confirm-type="send" bindinput="handleInput" bindconfirm="sendInput" />
+      <button class="send-btn" bindtap="sendInput">发送</button>
+    </view>
+  </view>
+
+  <custom-tabbar active="chat"></custom-tabbar>
+</view>

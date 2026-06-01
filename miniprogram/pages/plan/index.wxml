@@ -1,0 +1,68 @@
+<view class="page plan-page">
+  <view class="page-header">
+    <view class="page-title">我的方案</view>
+    <view class="page-subtitle">方案默认进入人工审批流程，小程序端仅展示受控摘要。</view>
+  </view>
+
+  <view class="tabs card">
+    <view class="tab {{activeTab === 'summary' ? 'active' : ''}}" data-tab="summary" bindtap="switchTab">方案概要</view>
+    <view class="tab {{activeTab === 'records' ? 'active' : ''}}" data-tab="records" bindtap="switchTab">咨询记录</view>
+  </view>
+
+  <view wx:if="{{activeTab === 'summary'}}">
+    <status-card type="success" title="已审批：可展示脱敏摘要" desc="审批通过后，小程序端只开放方案概要和价格区间，不展示完整行程、供应商、成本与毛利信息。"></status-card>
+
+    <view class="status-row">
+      <view class="status-item approved">已审批</view>
+      <view class="status-item pending">审批中</view>
+      <view class="status-item supplement">待补充</view>
+    </view>
+
+    <view class="plan-card card" wx:if="{{plan}}">
+      <view class="plan-top">
+        <view>
+          <view class="plan-name">{{plan.name}}</view>
+          <view class="plan-id">方案编号：{{plan.id}}</view>
+        </view>
+        <view class="approved-badge">{{plan.statusText}}</view>
+      </view>
+
+      <view class="summary-list">
+        <view wx:for="{{plan.summary}}" wx:key="*this" class="summary-item">
+          <view class="summary-dot"></view>
+          <text>{{item}}</text>
+        </view>
+      </view>
+
+      <view class="price-box">
+        <view class="price-label">参考价格区间</view>
+        <view class="price-value">{{plan.priceRange}}</view>
+        <view class="price-tip">完整报价需顾问审核后反馈</view>
+      </view>
+
+      <view class="valid-time">有效期：{{plan.validTime}}</view>
+      <view class="risk-tip">{{plan.tips}}</view>
+
+      <view class="plan-actions">
+        <button class="secondary-btn" bindtap="contactAdvisor">联系顾问</button>
+        <button class="primary-btn" bindtap="applyFullPlan">申请完整方案</button>
+      </view>
+    </view>
+
+    <view class="locked-card card">
+      <view class="lock-icon">□</view>
+      <view class="lock-title">未审批方案：顾问审核中</view>
+      <view class="lock-desc">未审批内容仅显示顾问审核中。更多执行安排与价格区间需销售或负责人审批后开放脱敏版本。</view>
+    </view>
+  </view>
+
+  <view wx:else class="record-card card">
+    <view class="record-title">模拟聊天摘要</view>
+    <view wx:for="{{records}}" wx:key="*this" class="record-item">
+      <view class="record-index">{{index + 1}}</view>
+      <text>{{item}}</text>
+    </view>
+  </view>
+
+  <custom-tabbar active="plan"></custom-tabbar>
+</view>

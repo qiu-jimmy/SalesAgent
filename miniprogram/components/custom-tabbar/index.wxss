@@ -1,0 +1,144 @@
+.tabbar-shell {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 99;
+  padding: 16rpx 24rpx calc(env(safe-area-inset-bottom) + 18rpx);
+  padding: 16rpx 24rpx calc(constant(safe-area-inset-bottom) + 18rpx);
+  background: linear-gradient(180deg, rgba(247, 250, 255, 0), rgba(247, 250, 255, 0.94) 28%, #f7faff 100%);
+}
+
+.tabbar {
+  height: 116rpx;
+  border-radius: 34rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 18rpx 46rpx rgba(20, 87, 217, 0.12);
+}
+
+.tabbar-item {
+  width: 25%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8b95a7;
+  font-size: 21rpx;
+  transition: all 0.2s ease;
+}
+
+.tabbar-item.is-active {
+  color: #1457d9;
+  font-weight: 700;
+}
+
+.tab-icon {
+  width: 44rpx;
+  height: 44rpx;
+  position: relative;
+  margin-bottom: 8rpx;
+  color: currentColor;
+}
+
+.home-roof {
+  position: absolute;
+  left: 7rpx;
+  top: 6rpx;
+  width: 30rpx;
+  height: 30rpx;
+  border-left: 5rpx solid currentColor;
+  border-top: 5rpx solid currentColor;
+  transform: rotate(45deg);
+  border-radius: 8rpx 0 0 0;
+}
+
+.home-body {
+  position: absolute;
+  left: 10rpx;
+  bottom: 5rpx;
+  width: 24rpx;
+  height: 24rpx;
+  border: 5rpx solid currentColor;
+  border-top: 0;
+  border-radius: 0 0 8rpx 8rpx;
+}
+
+.chat-bubble {
+  position: absolute;
+  left: 2rpx;
+  top: 6rpx;
+  width: 40rpx;
+  height: 28rpx;
+  border: 5rpx solid currentColor;
+  border-radius: 14rpx;
+}
+
+.chat-bubble::after {
+  content: '';
+  position: absolute;
+  left: 6rpx;
+  bottom: -12rpx;
+  width: 12rpx;
+  height: 12rpx;
+  border-left: 5rpx solid currentColor;
+  border-bottom: 5rpx solid currentColor;
+  border-radius: 0 0 0 6rpx;
+}
+
+.chat-dot {
+  position: absolute;
+  top: 10rpx;
+  width: 5rpx;
+  height: 5rpx;
+  border-radius: 50%;
+  background: currentColor;
+}
+.dot-1 { left: 9rpx; }
+.dot-2 { left: 17rpx; }
+.dot-3 { left: 25rpx; }
+
+.plan-paper {
+  position: absolute;
+  left: 9rpx;
+  top: 4rpx;
+  width: 28rpx;
+  height: 36rpx;
+  border: 5rpx solid currentColor;
+  border-radius: 6rpx;
+}
+
+.plan-paper view {
+  width: 14rpx;
+  height: 4rpx;
+  margin: 8rpx 0 0 6rpx;
+  border-radius: 999rpx;
+  background: currentColor;
+}
+
+.profile-head {
+  position: absolute;
+  left: 14rpx;
+  top: 4rpx;
+  width: 18rpx;
+  height: 18rpx;
+  border: 5rpx solid currentColor;
+  border-radius: 50%;
+}
+
+.profile-body {
+  position: absolute;
+  left: 7rpx;
+  bottom: 3rpx;
+  width: 32rpx;
+  height: 18rpx;
+  border: 5rpx solid currentColor;
+  border-radius: 22rpx 22rpx 8rpx 8rpx;
+}
+
+.tab-label {
+  font-size: 21rpx;
+}

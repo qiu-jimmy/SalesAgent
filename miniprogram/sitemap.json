@@ -1,0 +1,9 @@
+{
+  "desc": "求是研学 AI 智能体小程序 Demo sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}

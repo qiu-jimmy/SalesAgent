@@ -1,0 +1,27 @@
+<view class="recommend-card card {{selected ? 'is-selected' : ''}}" bindtap="handleTap">
+  <view class="product-visual visual-{{item.theme}}">
+    <image class="product-image" src="{{item.image}}" mode="aspectFill"></image>
+    <view class="visual-mask"></view>
+    <view class="visual-grid"></view>
+    <view class="visual-icon">{{item.icon}}</view>
+    <view class="fit-badge">适配 {{item.fit}}%</view>
+  </view>
+  <view class="product-body">
+    <view class="product-title-row">
+      <text class="product-title">{{item.title}}</text>
+      <view class="select-dot {{selected ? 'checked' : ''}}"></view>
+    </view>
+    <view class="product-meta">
+      <text>{{item.days}}</text>
+      <text>{{item.grade}}</text>
+    </view>
+    <view class="product-desc">{{item.desc}}</view>
+    <view class="reason-box">
+      <text class="reason-label">推荐理由</text>
+      <text class="reason-text">{{item.reason}}</text>
+    </view>
+    <view class="tag-row">
+      <text wx:for="{{item.tags}}" wx:key="*this" class="mini-tag">{{item}}</text>
+    </view>
+  </view>
+</view>
